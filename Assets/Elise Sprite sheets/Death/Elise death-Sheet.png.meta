@@ -1,0 +1,2548 @@
+fileFormatVersion: 2
+guid: a90bfad9a89d66a4eab43c29b7465966
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2444341661369852553
+    second: Elise death-Sheet_0
+  - first:
+      213: 7862600415495965801
+    second: Elise death-Sheet_1
+  - first:
+      213: -8499057740445499713
+    second: Elise death-Sheet_2
+  - first:
+      213: 3531870684174072635
+    second: Elise death-Sheet_3
+  - first:
+      213: -672069005659342786
+    second: Elise death-Sheet_4
+  - first:
+      213: -333288487598707143
+    second: Elise death-Sheet_5
+  - first:
+      213: 2821975974165306391
+    second: Elise death-Sheet_6
+  - first:
+      213: -4349776666630012594
+    second: Elise death-Sheet_7
+  - first:
+      213: 4365226507132316142
+    second: Elise death-Sheet_8
+  - first:
+      213: 9136617456141024695
+    second: Elise death-Sheet_9
+  - first:
+      213: 8278360451987242281
+    second: Elise death-Sheet_10
+  - first:
+      213: -8578617174301695895
+    second: Elise death-Sheet_11
+  - first:
+      213: 6770821621172256106
+    second: Elise death-Sheet_12
+  - first:
+      213: 674094888818695291
+    second: Elise death-Sheet_13
+  - first:
+      213: -1313590343565579429
+    second: Elise death-Sheet_14
+  - first:
+      213: 3770885311433077476
+    second: Elise death-Sheet_15
+  - first:
+      213: 3640272840618361322
+    second: Elise death-Sheet_16
+  - first:
+      213: 2635849134825349435
+    second: Elise death-Sheet_17
+  - first:
+      213: -7258785870347006789
+    second: Elise death-Sheet_18
+  - first:
+      213: -642772664920986722
+    second: Elise death-Sheet_19
+  - first:
+      213: 5118213532157530881
+    second: Elise death-Sheet_20
+  - first:
+      213: 4799135481288543913
+    second: Elise death-Sheet_21
+  - first:
+      213: 2661791738394755689
+    second: Elise death-Sheet_22
+  - first:
+      213: -7357188583942241148
+    second: Elise death-Sheet_23
+  - first:
+      213: 2464783145419925943
+    second: Elise death-Sheet_24
+  - first:
+      213: 3016434702195987206
+    second: Elise death-Sheet_25
+  - first:
+      213: 2747939647075468744
+    second: Elise death-Sheet_26
+  - first:
+      213: 7815672462808380564
+    second: Elise death-Sheet_27
+  - first:
+      213: -1572003661238254641
+    second: Elise death-Sheet_28
+  - first:
+      213: -4790028412216917808
+    second: Elise death-Sheet_29
+  - first:
+      213: 6902968648366581150
+    second: Elise death-Sheet_30
+  - first:
+      213: -6024263955049054882
+    second: Elise death-Sheet_31
+  - first:
+      213: -3981580975584491924
+    second: Elise death-Sheet_32
+  - first:
+      213: 3472649003655376097
+    second: Elise death-Sheet_33
+  - first:
+      213: 8428586537823985135
+    second: Elise death-Sheet_34
+  - first:
+      213: 5270984702011105602
+    second: Elise death-Sheet_35
+  - first:
+      213: -6088599180840519633
+    second: Elise death-Sheet_36
+  - first:
+      213: 7385308766876077238
+    second: Elise death-Sheet_37
+  - first:
+      213: -5005804877979987219
+    second: Elise death-Sheet_38
+  - first:
+      213: -7901991393355382375
+    second: Elise death-Sheet_39
+  - first:
+      213: 1847813212336950550
+    second: Elise death-Sheet_40
+  - first:
+      213: -8137188421782986240
+    second: Elise death-Sheet_41
+  - first:
+      213: 5673938381634127037
+    second: Elise death-Sheet_42
+  - first:
+      213: 3569579601623674578
+    second: Elise death-Sheet_43
+  - first:
+      213: -2082431581203868287
+    second: Elise death-Sheet_44
+  - first:
+      213: -3770717313016924857
+    second: Elise death-Sheet_45
+  - first:
+      213: 339518169513339998
+    second: Elise death-Sheet_46
+  - first:
+      213: -7783458779949017919
+    second: Elise death-Sheet_47
+  - first:
+      213: 6544637225967136209
+    second: Elise death-Sheet_48
+  - first:
+      213: -1135669702853011275
+    second: Elise death-Sheet_49
+  - first:
+      213: 3022542998309985562
+    second: Elise death-Sheet_50
+  - first:
+      213: -5243655445328760081
+    second: Elise death-Sheet_51
+  - first:
+      213: 8619747210212499726
+    second: Elise death-Sheet_52
+  - first:
+      213: -8798967975610621553
+    second: Elise death-Sheet_53
+  - first:
+      213: 2887125344492004701
+    second: Elise death-Sheet_54
+  - first:
+      213: 7683557295580670430
+    second: Elise death-Sheet_55
+  - first:
+      213: -7673009056236219006
+    second: Elise death-Sheet_56
+  - first:
+      213: 4093411182364395602
+    second: Elise death-Sheet_57
+  - first:
+      213: 1529018747716961176
+    second: Elise death-Sheet_58
+  - first:
+      213: -4694679514838419082
+    second: Elise death-Sheet_59
+  - first:
+      213: 5993983689135117325
+    second: Elise death-Sheet_60
+  - first:
+      213: -6264178358357477325
+    second: Elise death-Sheet_61
+  - first:
+      213: 8016624854256534802
+    second: Elise death-Sheet_62
+  - first:
+      213: 8280579537150097163
+    second: Elise death-Sheet_63
+  - first:
+      213: -8401248456548820650
+    second: Elise death-Sheet_64
+  - first:
+      213: 7212326657502173126
+    second: Elise death-Sheet_65
+  - first:
+      213: 8181456765597599571
+    second: Elise death-Sheet_66
+  - first:
+      213: -6248734319501210782
+    second: Elise death-Sheet_67
+  - first:
+      213: 4369024582705666889
+    second: Elise death-Sheet_68
+  - first:
+      213: -7245812957549145903
+    second: Elise death-Sheet_69
+  - first:
+      213: -704475296239018276
+    second: Elise death-Sheet_70
+  - first:
+      213: 7134465325855286868
+    second: Elise death-Sheet_71
+  - first:
+      213: 1008877848611989758
+    second: Elise death-Sheet_72
+  - first:
+      213: -1228808463240916954
+    second: Elise death-Sheet_73
+  - first:
+      213: -5219442898606804824
+    second: Elise death-Sheet_74
+  - first:
+      213: -6315511689135333696
+    second: Elise death-Sheet_75
+  - first:
+      213: -4507058552024259668
+    second: Elise death-Sheet_76
+  - first:
+      213: 1866012975664772669
+    second: Elise death-Sheet_77
+  - first:
+      213: -8265262079871002890
+    second: Elise death-Sheet_78
+  - first:
+      213: -5054387946404074585
+    second: Elise death-Sheet_79
+  - first:
+      213: -1671948790967285480
+    second: Elise death-Sheet_80
+  - first:
+      213: 5141749037563816457
+    second: Elise death-Sheet_81
+  - first:
+      213: 4957783673417303149
+    second: Elise death-Sheet_82
+  - first:
+      213: -6212054505022896294
+    second: Elise death-Sheet_83
+  - first:
+      213: -6845181141120681614
+    second: Elise death-Sheet_84
+  - first:
+      213: 1584799035873583582
+    second: Elise death-Sheet_85
+  - first:
+      213: 308885630631967681
+    second: Elise death-Sheet_86
+  - first:
+      213: 7621174024430158480
+    second: Elise death-Sheet_87
+  - first:
+      213: 6802874598155782229
+    second: Elise death-Sheet_88
+  - first:
+      213: 3295832835524768074
+    second: Elise death-Sheet_89
+  - first:
+      213: 6441743653627932561
+    second: Elise death-Sheet_90
+  - first:
+      213: 1773084570079509957
+    second: Elise death-Sheet_91
+  - first:
+      213: 5893171969453603824
+    second: Elise death-Sheet_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elise death-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 96
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98263a35acb0ce120800000000000000
+      internalID: 2444341661369852553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 3377
+        y: 99
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cc9788b619d1d60800000000000000
+      internalID: 7862600415495965801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 3489
+        y: 103
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe3637d3084d0a80800000000000000
+      internalID: -8499057740445499713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 3494
+        y: 101
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bbfc2bca9b30130800000000000000
+      internalID: 3531870684174072635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 3548
+        y: 29
+        width: 132
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38ff15dcc45ca6f0800000000000000
+      internalID: -672069005659342786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 73
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ea3f8e2ebef5bf0800000000000000
+      internalID: -333288487598707143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 2917
+        y: 80
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c5fc0723ca92720800000000000000
+      internalID: 2821975974165306391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 86
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e414c35fa2d72a3c0800000000000000
+      internalID: -4349776666630012594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 3142
+        y: 88
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9adb95166649c30800000000000000
+      internalID: 4365226507132316142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2
+        width: 87
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3be12b29cbce70800000000000000
+      internalID: 9136617456141024695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 2
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d775f68f4a2e270800000000000000
+      internalID: 8278360451987242281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960aea5a121a2f880800000000000000
+      internalID: -8578617174301695895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6db18f146ac6fd50800000000000000
+      internalID: 6770821621172256106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cd1f8dabdda5900800000000000000
+      internalID: 674094888818695291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5be36fca8035cde0800000000000000
+      internalID: -1313590343565579429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2f4b43630e45430800000000000000
+      internalID: 3770885311433077476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae14f8e8cd8d48230800000000000000
+      internalID: 3640272840618361322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3129c2a2da649420800000000000000
+      internalID: 2635849134825349435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc8759a5bc934b90800000000000000
+      internalID: -7258785870347006789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bad04baa96417f0800000000000000
+      internalID: -642772664920986722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103d8dc071c870740800000000000000
+      internalID: 5118213532157530881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae4d271b44f99240800000000000000
+      internalID: 4799135481288543913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962c619bb7590f420800000000000000
+      internalID: 2661791738394755689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 0
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484409486f306e990800000000000000
+      internalID: -7357188583942241148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 0
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9ef17363ba43220800000000000000
+      internalID: 2464783145419925943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 0
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6039d8041678cd920800000000000000
+      internalID: 3016434702195987206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 0
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c54520cc84a22620800000000000000
+      internalID: 2747939647075468744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 0
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494fe7a12b8d67c60800000000000000
+      internalID: 7815672462808380564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 2210
+        y: 0
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3c74abffe1f2ae0800000000000000
+      internalID: -1572003661238254641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 0
+        width: 78
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d048c9a986668db0800000000000000
+      internalID: -4790028412216917808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 0
+        width: 82
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956c8589654ccf50800000000000000
+      internalID: 6902968648366581150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 2553
+        y: 0
+        width: 83
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d7c1ec9d3856ca0800000000000000
+      internalID: -6024263955049054882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 57
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6645d1b2359eb8c0800000000000000
+      internalID: -3981580975584491924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 50
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec2e74bed3513030800000000000000
+      internalID: 3472649003655376097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2676
+        y: 2
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed53a1bcca58f470800000000000000
+      internalID: 8428586537823985135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 59
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241e3ebd8ac462940800000000000000
+      internalID: 5270984702011105602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 53
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f283446cd43f08ba0800000000000000
+      internalID: -6088599180840519633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 57
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc0a36c133ed7660800000000000000
+      internalID: 7385308766876077238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 66
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2d5114cfec78ab0800000000000000
+      internalID: -5005804877979987219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 3170
+        y: 65
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991cbdcb1bc765290800000000000000
+      internalID: -7901991393355382375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 3293
+        y: 67
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d0e949350c4a910800000000000000
+      internalID: 1847813212336950550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 6
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00224393e36e21f80800000000000000
+      internalID: -8137188421782986240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 48
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4c1c275e0edbe40800000000000000
+      internalID: 5673938381634127037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2569
+        y: 42
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de62483cb1b98130800000000000000
+      internalID: 3569579601623674578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 49
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185d9459287b913e0800000000000000
+      internalID: -2082431581203868287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 2801
+        y: 39
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745f539f498bbabc0800000000000000
+      internalID: -3770717313016924857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 2838
+        y: 41
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c22a0f9f536b400800000000000000
+      internalID: 339518169513339998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 2916
+        y: 31
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c45e396a799bf390800000000000000
+      internalID: -7783458779949017919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 40
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dda19dc1e833da50800000000000000
+      internalID: 6544637225967136209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 18
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8d54b1c6a4d30f0800000000000000
+      internalID: -1135669702853011275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 3079
+        y: 44
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d5c94c7da32f920800000000000000
+      internalID: 3022542998309985562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 3137
+        y: 2
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2f2a0972bca37b0800000000000000
+      internalID: -5243655445328760081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 5
+        width: 68
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0161661b6e7f9770800000000000000
+      internalID: 8619747210212499726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 3320
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e0bfbe39c3e580800000000000000
+      internalID: -8798967975610621553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5529744431211820800000000000000
+      internalID: 2887125344492004701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 3440
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9627ea6aa71aa60800000000000000
+      internalID: 7683557295580670430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 2665
+        y: 31
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2855facaaeef38590800000000000000
+      internalID: -7673009056236219006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 35
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258017458c7bec830800000000000000
+      internalID: 4093411182364395602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 2789
+        y: 0
+        width: 77
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8930590337a283510800000000000000
+      internalID: 1529018747716961176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 36
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679b0cfcad529deb0800000000000000
+      internalID: -4694679514838419082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 2902
+        y: 31
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0452646868ee2350800000000000000
+      internalID: 5993983689135117325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 36
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338b96cd8fa2119a0800000000000000
+      internalID: -6264178358357477325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 2957
+        y: 33
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215478fb4d5c04f60800000000000000
+      internalID: 8016624854256534802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 31
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07333677378ae270800000000000000
+      internalID: 8280579537150097163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 3025
+        y: 33
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659db9d5a05c86b80800000000000000
+      internalID: -8401248456548820650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 35
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c75f78e1e4571460800000000000000
+      internalID: 7212326657502173126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 3198
+        y: 42
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35749a2c49f5a8170800000000000000
+      internalID: 8181456765597599571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b865e5e390849a0800000000000000
+      internalID: -6248734319501210782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 28
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bde1bb5b4e1ac30800000000000000
+      internalID: 4369024582705666889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 2894
+        y: 18
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d05c5c4183b17b90800000000000000
+      internalID: -7245812957549145903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 2907
+        y: 2
+        width: 53
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde92a653733936f0800000000000000
+      internalID: -704475296239018276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 3023
+        y: 23
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45622f1f966b20360800000000000000
+      internalID: 7134465325855286868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 25
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8274cde01400e00800000000000000
+      internalID: 1008877848611989758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 3198
+        y: 32
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6201883963562fee0800000000000000
+      internalID: -1228808463240916954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 3317
+        y: 27
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a03b176650d097b0800000000000000
+      internalID: -5219442898606804824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 3436
+        y: 27
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ced24a649bca58a0800000000000000
+      internalID: -6315511689135333696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 15
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca325b85026b371c0800000000000000
+      internalID: -4507058552024259668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 2725
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36b4c03ae865e910800000000000000
+      internalID: 1866012975664772669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f658c9fde3eb4d80800000000000000
+      internalID: -8265262079871002890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 2780
+        y: 17
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aba19921f43bd9b0800000000000000
+      internalID: -5054387946404074585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81940c7de6b0cc8e0800000000000000
+      internalID: -1671948790967285480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 3003
+        y: 14
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90aa23ce1892b5740800000000000000
+      internalID: 5141749037563816457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 3022
+        y: 2
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d640547cbf59dc440800000000000000
+      internalID: 4957783673417303149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 15
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57cebe27595ac9a0800000000000000
+      internalID: -6212054505022896294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 3043
+        y: 2
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2797c4cf4080101a0800000000000000
+      internalID: -6845181141120681614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 11
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed160a593565ef510800000000000000
+      internalID: 1584799035873583582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 15
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb7a0238d1694400800000000000000
+      internalID: 308885630631967681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 22
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09208918569d3c960800000000000000
+      internalID: 7621174024430158480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 3228
+        y: 10
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5588a92676aa86e50800000000000000
+      internalID: 6802874598155782229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 3336
+        y: 22
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41b58870862dbd20800000000000000
+      internalID: 3295832835524768074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 3340
+        y: 8
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fae9029bba56950800000000000000
+      internalID: 6441743653627932561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 3450
+        y: 6
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdb054b5034b9810800000000000000
+      internalID: 1773084570079509957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elise death-Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 3564
+        y: 9
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb329fcea0c8c150800000000000000
+      internalID: 5893171969453603824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elise death-Sheet_0: 2444341661369852553
+      Elise death-Sheet_1: 7862600415495965801
+      Elise death-Sheet_10: 8278360451987242281
+      Elise death-Sheet_11: -8578617174301695895
+      Elise death-Sheet_12: 6770821621172256106
+      Elise death-Sheet_13: 674094888818695291
+      Elise death-Sheet_14: -1313590343565579429
+      Elise death-Sheet_15: 3770885311433077476
+      Elise death-Sheet_16: 3640272840618361322
+      Elise death-Sheet_17: 2635849134825349435
+      Elise death-Sheet_18: -7258785870347006789
+      Elise death-Sheet_19: -642772664920986722
+      Elise death-Sheet_2: -8499057740445499713
+      Elise death-Sheet_20: 5118213532157530881
+      Elise death-Sheet_21: 4799135481288543913
+      Elise death-Sheet_22: 2661791738394755689
+      Elise death-Sheet_23: -7357188583942241148
+      Elise death-Sheet_24: 2464783145419925943
+      Elise death-Sheet_25: 3016434702195987206
+      Elise death-Sheet_26: 2747939647075468744
+      Elise death-Sheet_27: 7815672462808380564
+      Elise death-Sheet_28: -1572003661238254641
+      Elise death-Sheet_29: -4790028412216917808
+      Elise death-Sheet_3: 3531870684174072635
+      Elise death-Sheet_30: 6902968648366581150
+      Elise death-Sheet_31: -6024263955049054882
+      Elise death-Sheet_32: -3981580975584491924
+      Elise death-Sheet_33: 3472649003655376097
+      Elise death-Sheet_34: 8428586537823985135
+      Elise death-Sheet_35: 5270984702011105602
+      Elise death-Sheet_36: -6088599180840519633
+      Elise death-Sheet_37: 7385308766876077238
+      Elise death-Sheet_38: -5005804877979987219
+      Elise death-Sheet_39: -7901991393355382375
+      Elise death-Sheet_4: -672069005659342786
+      Elise death-Sheet_40: 1847813212336950550
+      Elise death-Sheet_41: -8137188421782986240
+      Elise death-Sheet_42: 5673938381634127037
+      Elise death-Sheet_43: 3569579601623674578
+      Elise death-Sheet_44: -2082431581203868287
+      Elise death-Sheet_45: -3770717313016924857
+      Elise death-Sheet_46: 339518169513339998
+      Elise death-Sheet_47: -7783458779949017919
+      Elise death-Sheet_48: 6544637225967136209
+      Elise death-Sheet_49: -1135669702853011275
+      Elise death-Sheet_5: -333288487598707143
+      Elise death-Sheet_50: 3022542998309985562
+      Elise death-Sheet_51: -5243655445328760081
+      Elise death-Sheet_52: 8619747210212499726
+      Elise death-Sheet_53: -8798967975610621553
+      Elise death-Sheet_54: 2887125344492004701
+      Elise death-Sheet_55: 7683557295580670430
+      Elise death-Sheet_56: -7673009056236219006
+      Elise death-Sheet_57: 4093411182364395602
+      Elise death-Sheet_58: 1529018747716961176
+      Elise death-Sheet_59: -4694679514838419082
+      Elise death-Sheet_6: 2821975974165306391
+      Elise death-Sheet_60: 5993983689135117325
+      Elise death-Sheet_61: -6264178358357477325
+      Elise death-Sheet_62: 8016624854256534802
+      Elise death-Sheet_63: 8280579537150097163
+      Elise death-Sheet_64: -8401248456548820650
+      Elise death-Sheet_65: 7212326657502173126
+      Elise death-Sheet_66: 8181456765597599571
+      Elise death-Sheet_67: -6248734319501210782
+      Elise death-Sheet_68: 4369024582705666889
+      Elise death-Sheet_69: -7245812957549145903
+      Elise death-Sheet_7: -4349776666630012594
+      Elise death-Sheet_70: -704475296239018276
+      Elise death-Sheet_71: 7134465325855286868
+      Elise death-Sheet_72: 1008877848611989758
+      Elise death-Sheet_73: -1228808463240916954
+      Elise death-Sheet_74: -5219442898606804824
+      Elise death-Sheet_75: -6315511689135333696
+      Elise death-Sheet_76: -4507058552024259668
+      Elise death-Sheet_77: 1866012975664772669
+      Elise death-Sheet_78: -8265262079871002890
+      Elise death-Sheet_79: -5054387946404074585
+      Elise death-Sheet_8: 4365226507132316142
+      Elise death-Sheet_80: -1671948790967285480
+      Elise death-Sheet_81: 5141749037563816457
+      Elise death-Sheet_82: 4957783673417303149
+      Elise death-Sheet_83: -6212054505022896294
+      Elise death-Sheet_84: -6845181141120681614
+      Elise death-Sheet_85: 1584799035873583582
+      Elise death-Sheet_86: 308885630631967681
+      Elise death-Sheet_87: 7621174024430158480
+      Elise death-Sheet_88: 6802874598155782229
+      Elise death-Sheet_89: 3295832835524768074
+      Elise death-Sheet_9: 9136617456141024695
+      Elise death-Sheet_90: 6441743653627932561
+      Elise death-Sheet_91: 1773084570079509957
+      Elise death-Sheet_92: 5893171969453603824
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

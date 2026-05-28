@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 936b2055acf0c1a4faac1a5b4e7378f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4129155471515635776
+    second: Parry deflect 7 second part-Sheet_0
+  - first:
+      213: -6079384907876947226
+    second: Parry deflect 7 second part-Sheet_1
+  - first:
+      213: 9165265547847481526
+    second: Parry deflect 7 second part-Sheet_2
+  - first:
+      213: 5675326577996617341
+    second: Parry deflect 7 second part-Sheet_3
+  - first:
+      213: 1571687185604413970
+    second: Parry deflect 7 second part-Sheet_4
+  - first:
+      213: 8333899407959417646
+    second: Parry deflect 7 second part-Sheet_5
+  - first:
+      213: -4429487229112119384
+    second: Parry deflect 7 second part-Sheet_6
+  - first:
+      213: 8799698547735820891
+    second: Parry deflect 7 second part-Sheet_7
+  - first:
+      213: -1018881266611527299
+    second: Parry deflect 7 second part-Sheet_8
+  - first:
+      213: -2520159939401205568
+    second: Parry deflect 7 second part-Sheet_9
+  - first:
+      213: 4867665435630732772
+    second: Parry deflect 7 second part-Sheet_10
+  - first:
+      213: 3088307223474178736
+    second: Parry deflect 7 second part-Sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 20
+        width: 39
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf23f1d9fa42b6c0800000000000000
+      internalID: -4129155471515635776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 65
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaaf11e2afa1aba0800000000000000
+      internalID: -6079384907876947226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 54
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b83393c470913f70800000000000000
+      internalID: 9165265547847481526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 112
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7652d9147fc2ce40800000000000000
+      internalID: 5675326577996617341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 0
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a0cfb0b21cfc510800000000000000
+      internalID: 1571687185604413970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23624d4b55f7a370800000000000000
+      internalID: 8333899407959417646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 39
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af84a365dc4782c0800000000000000
+      internalID: -4429487229112119384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 8
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a7054d43fce1a70800000000000000
+      internalID: 8799698547735820891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 14
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71e153e2e43cd1f0800000000000000
+      internalID: -1018881266611527299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 8
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c832d233e7960dd0800000000000000
+      internalID: -2520159939401205568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 14
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e587387ceb6d8340800000000000000
+      internalID: 4867665435630732772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parry deflect 7 second part-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 10
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba8374ae0fdbda20800000000000000
+      internalID: 3088307223474178736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Parry deflect 7 second part-Sheet_0: -4129155471515635776
+      Parry deflect 7 second part-Sheet_1: -6079384907876947226
+      Parry deflect 7 second part-Sheet_10: 4867665435630732772
+      Parry deflect 7 second part-Sheet_11: 3088307223474178736
+      Parry deflect 7 second part-Sheet_2: 9165265547847481526
+      Parry deflect 7 second part-Sheet_3: 5675326577996617341
+      Parry deflect 7 second part-Sheet_4: 1571687185604413970
+      Parry deflect 7 second part-Sheet_5: 8333899407959417646
+      Parry deflect 7 second part-Sheet_6: -4429487229112119384
+      Parry deflect 7 second part-Sheet_7: 8799698547735820891
+      Parry deflect 7 second part-Sheet_8: -1018881266611527299
+      Parry deflect 7 second part-Sheet_9: -2520159939401205568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

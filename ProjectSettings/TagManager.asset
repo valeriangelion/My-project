@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - MovingPlatform
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Graund
+  - Water
+  - UI
+  - Player
+  - OneWayPlatform
+  - fallingplatfrom
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Backgraund
+    uniqueID: 3092022321
+    locked: 0
+  - name: randomitemsinbg
+    uniqueID: 3528250143
+    locked: 0
+  - name: Midgraund
+    uniqueID: 2840059283
+    locked: 0
+  - name: Foregraund
+    uniqueID: 3398849865
+    locked: 0
+  - name: Player
+    uniqueID: 1056254005
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

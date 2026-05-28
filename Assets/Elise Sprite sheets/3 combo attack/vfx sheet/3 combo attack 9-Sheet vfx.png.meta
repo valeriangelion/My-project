@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 2a4d89f9481378242909c5e1d9f638fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -81619682588339485
+    second: 3 combo attack 9-Sheet vfx_0
+  - first:
+      213: -403438100809310511
+    second: 3 combo attack 9-Sheet vfx_1
+  - first:
+      213: 4935710032355281551
+    second: 3 combo attack 9-Sheet vfx_2
+  - first:
+      213: -6982618575241002206
+    second: 3 combo attack 9-Sheet vfx_3
+  - first:
+      213: -1756013464321510086
+    second: 3 combo attack 9-Sheet vfx_4
+  - first:
+      213: 1784262269069193156
+    second: 3 combo attack 9-Sheet vfx_5
+  - first:
+      213: 6043238741172470967
+    second: 3 combo attack 9-Sheet vfx_6
+  - first:
+      213: 5565860275712967243
+    second: 3 combo attack 9-Sheet vfx_7
+  - first:
+      213: -2538400332972413416
+    second: 3 combo attack 9-Sheet vfx_8
+  - first:
+      213: 1833077971596480332
+    second: 3 combo attack 9-Sheet vfx_9
+  - first:
+      213: 3498609030715094645
+    second: 3 combo attack 9-Sheet vfx_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 53
+        width: 147
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e254a4c4570edef0800000000000000
+      internalID: -81619682588339485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_1
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 78
+        width: 108
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de17605f23b66af0800000000000000
+      internalID: -403438100809310511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 91
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a4ed8bf1a2f7440800000000000000
+      internalID: 4935710032355281551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_3
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 101
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22347bcb661c81f90800000000000000
+      internalID: -6982618575241002206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a353056de0361a7e0800000000000000
+      internalID: -1756013464321510086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_5
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 93
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf600e8419f2c810800000000000000
+      internalID: 1784262269069193156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_6
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 20
+        width: 146
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4c67cdd95edd350800000000000000
+      internalID: 6043238741172470967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_7
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 99
+        width: 55
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42445b7e68ed3d40800000000000000
+      internalID: 5565860275712967243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_8
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 36
+        width: 117
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e227f985ac5ccd0800000000000000
+      internalID: -2538400332972413416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_9
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 163
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f0a9ef3b6607910800000000000000
+      internalID: 1833077971596480332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet vfx_10
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 30
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5763fb3806e8d8030800000000000000
+      internalID: 3498609030715094645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      3 combo attack 9-Sheet vfx_0: -81619682588339485
+      3 combo attack 9-Sheet vfx_1: -403438100809310511
+      3 combo attack 9-Sheet vfx_10: 3498609030715094645
+      3 combo attack 9-Sheet vfx_2: 4935710032355281551
+      3 combo attack 9-Sheet vfx_3: -6982618575241002206
+      3 combo attack 9-Sheet vfx_4: -1756013464321510086
+      3 combo attack 9-Sheet vfx_5: 1784262269069193156
+      3 combo attack 9-Sheet vfx_6: 6043238741172470967
+      3 combo attack 9-Sheet vfx_7: 5565860275712967243
+      3 combo attack 9-Sheet vfx_8: -2538400332972413416
+      3 combo attack 9-Sheet vfx_9: 1833077971596480332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

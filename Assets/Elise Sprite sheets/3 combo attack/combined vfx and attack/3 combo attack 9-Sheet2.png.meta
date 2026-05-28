@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 74527bc4fa546ae4bbf779d1871e331f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5420796123013846551
+    second: 3 combo attack 9-Sheet2_0
+  - first:
+      213: 1837235295528790099
+    second: 3 combo attack 9-Sheet2_1
+  - first:
+      213: 7080447928548621235
+    second: 3 combo attack 9-Sheet2_2
+  - first:
+      213: 2035532672805152043
+    second: 3 combo attack 9-Sheet2_3
+  - first:
+      213: 6063738475187668507
+    second: 3 combo attack 9-Sheet2_4
+  - first:
+      213: 5473430094893199373
+    second: 3 combo attack 9-Sheet2_5
+  - first:
+      213: 674019511297060458
+    second: 3 combo attack 9-Sheet2_6
+  - first:
+      213: -6790441563780606827
+    second: 3 combo attack 9-Sheet2_7
+  - first:
+      213: -2577389583730272302
+    second: 3 combo attack 9-Sheet2_8
+  - first:
+      213: -8672463443932217403
+    second: 3 combo attack 9-Sheet2_9
+  - first:
+      213: 4766784406324907183
+    second: 3 combo attack 9-Sheet2_10
+  - first:
+      213: 1889628083459381588
+    second: 3 combo attack 9-Sheet2_11
+  - first:
+      213: -36539845629266626
+    second: 3 combo attack 9-Sheet2_12
+  - first:
+      213: -4210611617046972550
+    second: 3 combo attack 9-Sheet2_13
+  - first:
+      213: 2949313527376444701
+    second: 3 combo attack 9-Sheet2_14
+  - first:
+      213: -4870377063480463204
+    second: 3 combo attack 9-Sheet2_15
+  - first:
+      213: -3591791346640334446
+    second: 3 combo attack 9-Sheet2_16
+  - first:
+      213: 66582892795133271
+    second: 3 combo attack 9-Sheet2_17
+  - first:
+      213: -4923141133373040178
+    second: 3 combo attack 9-Sheet2_18
+  - first:
+      213: -3935973956920096453
+    second: 3 combo attack 9-Sheet2_19
+  - first:
+      213: -6389218348014606062
+    second: 3 combo attack 9-Sheet2_20
+  - first:
+      213: -2156635332225786787
+    second: 3 combo attack 9-Sheet2_21
+  - first:
+      213: -4187952344063588180
+    second: 3 combo attack 9-Sheet2_22
+  - first:
+      213: -3337186791398244072
+    second: 3 combo attack 9-Sheet2_23
+  - first:
+      213: -7138262082098264527
+    second: 3 combo attack 9-Sheet2_24
+  - first:
+      213: 3061538790663683577
+    second: 3 combo attack 9-Sheet2_25
+  - first:
+      213: -8916732265073065156
+    second: 3 combo attack 9-Sheet2_26
+  - first:
+      213: 7063094453211958389
+    second: 3 combo attack 9-Sheet2_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 84
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9e1ff85a675c4b0800000000000000
+      internalID: -5420796123013846551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 0
+        width: 160
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358adc664cb2f7910800000000000000
+      internalID: 1837235295528790099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_2
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 0
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb7acf80edc24260800000000000000
+      internalID: 7080447928548621235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 0
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25a0436e2aaf3c10800000000000000
+      internalID: 2035532672805152043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_4
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 0
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b160e60240ab62450800000000000000
+      internalID: 6063738475187668507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_5
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 0
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00ba0dfba785fb40800000000000000
+      internalID: 5473430094893199373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_6
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 0
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e2b86ac299a5900800000000000000
+      internalID: 674019511297060458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_7
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 0
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5941fc2006183c1a0800000000000000
+      internalID: -6790441563780606827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_8
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 0
+        width: 75
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d717f544d54b3cd0800000000000000
+      internalID: -2577389583730272302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_9
+      rect:
+        serializedVersion: 2
+        x: 3053
+        y: 0
+        width: 161
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cffbd8427835a780800000000000000
+      internalID: -8672463443932217403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_10
+      rect:
+        serializedVersion: 2
+        x: 3398
+        y: 0
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac0edb7925072240800000000000000
+      internalID: 4766784406324907183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_11
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 46
+        width: 82
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459d230fabe493a10800000000000000
+      internalID: 1889628083459381588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_12
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 0
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35be19343f2e7ff0800000000000000
+      internalID: -36539845629266626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_13
+      rect:
+        serializedVersion: 2
+        x: 4065
+        y: 0
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7738c60b07e095c0800000000000000
+      internalID: -4210611617046972550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_14
+      rect:
+        serializedVersion: 2
+        x: 4403
+        y: 0
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1df68ae6011ee820800000000000000
+      internalID: 2949313527376444701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_15
+      rect:
+        serializedVersion: 2
+        x: 4742
+        y: 0
+        width: 62
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9079097dd1f86cb0800000000000000
+      internalID: -4870377063480463204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_16
+      rect:
+        serializedVersion: 2
+        x: 5082
+        y: 0
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2915e24ecc4672ec0800000000000000
+      internalID: -3591791346640334446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_17
+      rect:
+        serializedVersion: 2
+        x: 5419
+        y: 1
+        width: 102
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dfb29c9cc8ce000800000000000000
+      internalID: 66582892795133271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_18
+      rect:
+        serializedVersion: 2
+        x: 5781
+        y: 0
+        width: 137
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec99f2e193d7dabb0800000000000000
+      internalID: -4923141133373040178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_19
+      rect:
+        serializedVersion: 2
+        x: 5863
+        y: 0
+        width: 112
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39c6943a8c9069c0800000000000000
+      internalID: -3935973956920096453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_20
+      rect:
+        serializedVersion: 2
+        x: 6128
+        y: 0
+        width: 147
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2196e2693cfe457a0800000000000000
+      internalID: -6389218348014606062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_21
+      rect:
+        serializedVersion: 2
+        x: 6191
+        y: 0
+        width: 156
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c10a877971212e0800000000000000
+      internalID: -2156635332225786787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_22
+      rect:
+        serializedVersion: 2
+        x: 6488
+        y: 0
+        width: 158
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca843d3288761e5c0800000000000000
+      internalID: -4187952344063588180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_23
+      rect:
+        serializedVersion: 2
+        x: 6824
+        y: 0
+        width: 158
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811059d5b4eefa1d0800000000000000
+      internalID: -3337186791398244072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_24
+      rect:
+        serializedVersion: 2
+        x: 7156
+        y: 0
+        width: 134
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13684ead47ccfec90800000000000000
+      internalID: -7138262082098264527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_25
+      rect:
+        serializedVersion: 2
+        x: 7492
+        y: 0
+        width: 128
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd76933f45cc7a20800000000000000
+      internalID: 3061538790663683577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_26
+      rect:
+        serializedVersion: 2
+        x: 7831
+        y: 0
+        width: 110
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c334e0f6f37614480800000000000000
+      internalID: -8916732265073065156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3 combo attack 9-Sheet2_27
+      rect:
+        serializedVersion: 2
+        x: 8163
+        y: 0
+        width: 95
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c0bbabbf6250260800000000000000
+      internalID: 7063094453211958389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      3 combo attack 9-Sheet2_0: -5420796123013846551
+      3 combo attack 9-Sheet2_1: 1837235295528790099
+      3 combo attack 9-Sheet2_10: 4766784406324907183
+      3 combo attack 9-Sheet2_11: 1889628083459381588
+      3 combo attack 9-Sheet2_12: -36539845629266626
+      3 combo attack 9-Sheet2_13: -4210611617046972550
+      3 combo attack 9-Sheet2_14: 2949313527376444701
+      3 combo attack 9-Sheet2_15: -4870377063480463204
+      3 combo attack 9-Sheet2_16: -3591791346640334446
+      3 combo attack 9-Sheet2_17: 66582892795133271
+      3 combo attack 9-Sheet2_18: -4923141133373040178
+      3 combo attack 9-Sheet2_19: -3935973956920096453
+      3 combo attack 9-Sheet2_2: 7080447928548621235
+      3 combo attack 9-Sheet2_20: -6389218348014606062
+      3 combo attack 9-Sheet2_21: -2156635332225786787
+      3 combo attack 9-Sheet2_22: -4187952344063588180
+      3 combo attack 9-Sheet2_23: -3337186791398244072
+      3 combo attack 9-Sheet2_24: -7138262082098264527
+      3 combo attack 9-Sheet2_25: 3061538790663683577
+      3 combo attack 9-Sheet2_26: -8916732265073065156
+      3 combo attack 9-Sheet2_27: 7063094453211958389
+      3 combo attack 9-Sheet2_3: 2035532672805152043
+      3 combo attack 9-Sheet2_4: 6063738475187668507
+      3 combo attack 9-Sheet2_5: 5473430094893199373
+      3 combo attack 9-Sheet2_6: 674019511297060458
+      3 combo attack 9-Sheet2_7: -6790441563780606827
+      3 combo attack 9-Sheet2_8: -2577389583730272302
+      3 combo attack 9-Sheet2_9: -8672463443932217403
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

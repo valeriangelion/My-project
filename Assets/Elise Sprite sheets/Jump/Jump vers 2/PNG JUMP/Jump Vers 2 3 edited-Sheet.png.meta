@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: e26925a9d092afb449a8963e5f08a96f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5892607536593288255
+    second: Jump Vers 2 3 edited-Sheet_0
+  - first:
+      213: -8896423591228715412
+    second: Jump Vers 2 3 edited-Sheet_1
+  - first:
+      213: -7560890801877416740
+    second: Jump Vers 2 3 edited-Sheet_2
+  - first:
+      213: -2678740378046574645
+    second: Jump Vers 2 3 edited-Sheet_3
+  - first:
+      213: 993673974418694937
+    second: Jump Vers 2 3 edited-Sheet_4
+  - first:
+      213: 7921779388286169188
+    second: Jump Vers 2 3 edited-Sheet_5
+  - first:
+      213: -6027214751752483985
+    second: Jump Vers 2 3 edited-Sheet_6
+  - first:
+      213: -159054712938626292
+    second: Jump Vers 2 3 edited-Sheet_7
+  - first:
+      213: 7186299165364887110
+    second: Jump Vers 2 3 edited-Sheet_8
+  - first:
+      213: 5168378053903968444
+    second: Jump Vers 2 3 edited-Sheet_9
+  - first:
+      213: -6375151684906781678
+    second: Jump Vers 2 3 edited-Sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 31
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c341947aa0493ea0800000000000000
+      internalID: -5892607536593288255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 13
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e486901ed898480800000000000000
+      internalID: -8896423591228715412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 31
+        width: 93
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4049000e1521790800000000000000
+      internalID: -7560890801877416740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 31
+        width: 101
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfc90991d333dad0800000000000000
+      internalID: -2678740378046574645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 31
+        width: 105
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913e6cb073d3acd00800000000000000
+      internalID: 993673974418694937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 31
+        width: 111
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460fecbd160dfed60800000000000000
+      internalID: 7921779388286169188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 31
+        width: 114
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b8cc8ed180b5ca0800000000000000
+      internalID: -6027214751752483985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 31
+        width: 99
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03017fc49ceacdf0800000000000000
+      internalID: -159054712938626292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 31
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e9249240ddab360800000000000000
+      internalID: 7186299165364887110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 31
+        width: 101
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8eedfe474c9b740800000000000000
+      internalID: 5168378053903968444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump Vers 2 3 edited-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 31
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214f5efc159e687a0800000000000000
+      internalID: -6375151684906781678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jump Vers 2 3 edited-Sheet_0: -5892607536593288255
+      Jump Vers 2 3 edited-Sheet_1: -8896423591228715412
+      Jump Vers 2 3 edited-Sheet_10: -6375151684906781678
+      Jump Vers 2 3 edited-Sheet_2: -7560890801877416740
+      Jump Vers 2 3 edited-Sheet_3: -2678740378046574645
+      Jump Vers 2 3 edited-Sheet_4: 993673974418694937
+      Jump Vers 2 3 edited-Sheet_5: 7921779388286169188
+      Jump Vers 2 3 edited-Sheet_6: -6027214751752483985
+      Jump Vers 2 3 edited-Sheet_7: -159054712938626292
+      Jump Vers 2 3 edited-Sheet_8: 7186299165364887110
+      Jump Vers 2 3 edited-Sheet_9: 5168378053903968444
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
